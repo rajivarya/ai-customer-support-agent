@@ -1,0 +1,39 @@
+{
+  "articles": [
+    {
+      "id": "kb_001",
+      "topic": "account",
+      "title": "How to Reset Your Password",
+      "content": "To reset your password: 1. Go to login page 2. Click 'Forgot Password' 3. Enter your email 4. Check your email for reset link 5. Create new password",
+      "keywords": ["password", "reset", "login", "forgot"]
+    },
+    {
+      "id": "kb_002",
+      "topic": "billing",
+      "title": "Understanding Your Subscription Charges",
+      "content": "Your subscription is billed monthly on the date you signed up. If you see duplicate charges, it may be due to: 1. Annual renewal + monthly charge overlap 2. Plan upgrade mid-cycle 3. Failed payment retry",
+      "keywords": ["billing", "charge", "subscription", "duplicate", "payment"]
+    },
+    {
+      "id": "kb_003",
+      "topic": "bug",
+      "title": "Export Feature Troubleshooting",
+      "content": "If export is failing: 1. Check file size (max 50MB) 2. Verify format compatibility 3. Clear browser cache 4. Try different browser 5. Contact support if issue persists",
+      "keywords": ["export", "pdf", "crash", "fails", "download"]
+    },
+    {
+      "id": "kb_004",
+      "topic": "technical_issue",
+      "title": "API Integration Best Practices",
+      "content": "Common API issues: 1. Rate limiting (429 errors) 2. Timeout errors (504) - increase timeout to 30s 3. Authentication failures - verify API key 4. CORS issues - check allowed origins",
+      "keywords": ["api", "integration", "504", "timeout", "error"]
+    },
+    {
+      "id": "kb_005",
+      "topic": "feature_request",
+      "title": "Feature Request Process",
+      "content": "We love feature ideas! Submit via: 1. Feature request form 2. Community forum voting 3. Contact product team. Popular requests are reviewed quarterly.",
+      "keywords": ["feature", "request", "add", "dark mode", "enhancement"]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+2026-02-03 17:34:51 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 17:34:51 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158091.489316: Test Email
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.60)
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:139 -   Reason: Defaulting to human review for safety
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 17:34:51 - ai_support_agent - INFO - process_email:171 - Email email_1770158091.489316 processed in 463.82ms
+2026-02-03 17:35:26 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 17:35:26 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 17:35:26 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158126.590502: Test Email
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.60)
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:139 -   Reason: Defaulting to human review for safety
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 17:35:27 - ai_support_agent - INFO - process_email:171 - Email email_1770158126.590502 processed in 688.98ms
+2026-02-03 22:42:41 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:41 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:42:41 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:42 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:42 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:42:43 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:44 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:46 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:42:46 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:47 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:42:50 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:42:57 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158581.184261: Test Deployment
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.20)
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.20)
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:01 - ai_support_agent - INFO - process_email:171 - Email email_1770158581.184261 processed in 691.06ms
+2026-02-03 22:43:05 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158585.745619: Test Email Processing
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.14)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.14)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:171 - Email email_1770158585.745619 processed in 413.77ms
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158586.195738: Batch Test 1
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:171 - Email email_1770158586.195738 processed in 408.65ms
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158586.604677: Batch Test 2
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:171 - Email email_1770158586.604677 processed in 369.28ms
+2026-02-03 22:43:06 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158586.997047: URGENT: System Down
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:106 -   Urgency: high (confidence: 0.90)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:125 -   Generated response with urgent and empathetic tone
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:171 - Email email_1770158586.997047 processed in 388.99ms
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158587.411143: Feature Request
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:106 -   Urgency: low (confidence: 0.90)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.11)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:125 -   Generated response with friendly and conversational tone
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.11)
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:171 - Email email_1770158587.411143 processed in 345.46ms
+2026-02-03 22:43:07 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158587.779395: Billing Question
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:171 - Email email_1770158587.779395 processed in 404.76ms
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158588.206765: URGENT: Double Charged
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:106 -   Urgency: high (confidence: 0.90)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:125 -   Generated response with urgent and empathetic tone
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:171 - Email email_1770158588.206765 processed in 369.53ms
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158588.599916: Password Help
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:08 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.11)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.11)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:171 - Email email_1770158588.599916 processed in 408.23ms
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158589.051712: Performance Test 1
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:171 - Email email_1770158589.051712 processed in 433.20ms
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158589.517893: Performance Test 2
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:171 - Email email_1770158589.517893 processed in 367.93ms
+2026-02-03 22:43:09 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158589.916606: Performance Test 3
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:171 - Email email_1770158589.916606 processed in 415.51ms
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158590.358178: Performance Test 4
+2026-02-03 22:43:10 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:171 - Email email_1770158590.358178 processed in 421.24ms
+2026-02-03 22:43:10 - ai_support_agent - INFO - process_email:90 - Processing email email_1770158590.807282: Performance Test 5
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-03 22:43:11 - ai_support_agent - INFO - process_email:171 - Email email_1770158590.807282 processed in 337.56ms
+2026-02-03 22:43:17 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:43:17 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:43:36 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:43:48 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:43:48 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:44:18 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:44:18 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:44:28 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:44:49 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:44:49 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:45:19 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:45:19 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:45:28 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:45:50 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:45:50 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:46:20 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:46:20 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:46:29 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:46:51 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:46:51 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:47:21 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:47:21 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:47:29 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:47:52 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:47:54 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:48:07 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:07 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:08 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:09 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:10 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:12 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:17 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:17 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:48:17 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:17 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:48:18 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:18 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:19 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:21 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:48:22 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:23 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:48:26 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:33 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:46 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with anthropic
+2026-02-03 22:48:53 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:48:53 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:52:18 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:52:18 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-03 22:52:22 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-03 22:52:22 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:10:33 - ai_support_agent - INFO - process_email:90 - Processing email email_1770167433.386636: Test Chat
+2026-02-04 01:10:34 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 01:10:34 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 01:10:34 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 01:10:35 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 01:10:35 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 01:10:35 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-04 01:10:35 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 01:10:35 - ai_support_agent - INFO - process_email:171 - Email email_1770167433.386636 processed in 1692.08ms
+2026-02-04 01:11:56 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:11:58 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:18:34 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:18:35 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:18:58 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:18:59 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:20:00 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:20:00 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:22:04 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:22:04 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:23:27 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:23:27 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:25:53 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 01:25:55 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 01:33:37 - ai_support_agent - INFO - process_email:90 - Processing email email_1770168817.007629: Test Chat UI
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 01:33:38 - ai_support_agent - INFO - process_email:171 - Email email_1770168817.007629 processed in 1667.93ms
+2026-02-04 01:40:37 - ai_support_agent - INFO - process_email:90 - Processing email email_1770169237.406113: how do I reset my password...
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 01:40:38 - ai_support_agent - INFO - process_email:171 - Email email_1770169237.406113 processed in 767.83ms
+2026-02-04 01:59:49 - ai_support_agent - INFO - process_email:90 - Processing email email_1770170389.971639: the export feature crashes when I...
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 01:59:50 - ai_support_agent - INFO - process_email:171 - Email email_1770170389.971639 processed in 768.79ms
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:90 - Processing email email_1770170517.531833: I was charged twice for my...
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.00)
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 02:01:57 - ai_support_agent - INFO - process_email:171 - Email email_1770170517.531833 processed in 385.69ms
+2026-02-04 02:02:33 - ai_support_agent - INFO - process_email:90 - Processing email email_1770170553.893014: can you add dark mode ...
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 0.11)
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:139 -   Reason: No relevant knowledge base articles found (score: 0.11)
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 02:02:34 - ai_support_agent - INFO - process_email:171 - Email email_1770170553.893014 processed in 413.50ms
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:90 - Processing email email_1770170623.077939: our api integration falls intermittently with...
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:106 -   Urgency: medium (confidence: 0.50)
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:107 -   Topic: technical_issue (confidence: 0.50)
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:114 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:125 -   Generated response with professional and helpful tone
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:137 -   Decision: escalate_to_human
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:139 -   Reason: Defaulting to human review for safety
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:146 -   Follow-up: wait_engineering_fix
+2026-02-04 02:03:43 - ai_support_agent - INFO - process_email:171 - Email email_1770170623.077939 processed in 515.72ms
+2026-02-04 02:21:17 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 02:21:18 - ai_support_agent - INFO - __init__:69 - All components initialized successfully
+2026-02-04 02:23:21 - ai_support_agent - INFO - __init__:54 - Initializing Customer Support Agent with gemini
+2026-02-04 02:23:22 - ai_support_agent - INFO - __init__:69 - All components initialized successfully

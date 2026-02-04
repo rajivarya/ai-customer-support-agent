@@ -1,0 +1,67 @@
+services:
+  ai-support-agent:
+    build: .
+    container_name: ai-customer-support-agent
+    restart: unless-stopped
+    environment:
+      - LLM_PROVIDER=gemini
+      - LLM_MODEL=gemini-2.0-flash
+      - GEMINI_API_KEY=AIzaSyBkc_tR5POofiwQwiRIa_AXOwY_7WeHkuw
+      - LOG_LEVEL=INFO
+      - ENABLE_EMBEDDINGS=false
+      - MAX_KB_ARTICLES=3
+      - CONFIDENCE_THRESHOLD=0.7
+      - ESCALATION_THRESHOLD=0.5
+      - MAX_RESPONSE_LENGTH=1000
+      - RESPONSE_TEMPERATURE=0.7
+      - PORT=8000
+      - DEBUG=false
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+      - ./web:/app/web
+    networks:
+      - ai-support-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Chat Interface Service
+  chat-interface:
+    build: .
+    container_name: ai-support-chat
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - LLM_PROVIDER=gemini
+      - LLM_MODEL=gemini-2.0-flash
+      - GEMINI_API_KEY=AIzaSyBkc_tR5POofiwQwiRIa_AXOwY_7WeHkuw
+      - LOG_LEVEL=INFO
+      - PORT=8000
+      - DEBUG=false
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./output:/app/output
+      - ./config:/app/config
+      - ./web:/app/web
+    command: ["python", "deploy/simple_chat_server.py"]
+    depends_on:
+      - ai-support-agent
+    networks:
+      - ai-support-network
+
+networks:
+  ai-support-network:
+    driver: bridge
+
+volumes:
+  logs:

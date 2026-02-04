@@ -1,0 +1,1025 @@
+2026-02-04 02:23:21 - enhanced_ai_support_agent - INFO - __init__:31 - Initializing Enhanced Customer Support Agent with default
+2026-02-04 02:23:47 - enhanced_ai_support_agent - INFO - __init__:31 - Initializing Enhanced Customer Support Agent with default
+2026-02-04 02:25:29 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:26:44 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:28:40 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:28:57 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:29:45 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:30:05 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:30:59 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:32:18 - enhanced_ai_support_agent - INFO - __init__:41 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:38:54 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:38:54 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 02:39:06 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_e17bbd44.1770172746: Password Reset Help
+2026-02-04 02:39:06 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 02:39:06 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 02:39:06 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 02:39:06 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_e17bbd44.1770172746: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:39:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_9bf7d352.1770172750: Export Issue
+2026-02-04 02:39:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 02:39:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:39:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:39:10 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_9bf7d352.1770172750: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:39:14 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_112875f0.1770172754: Billing Problem
+2026-02-04 02:39:14 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 02:39:14 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 02:39:14 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:39:14 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_112875f0.1770172754: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:39:19 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_264a472e.1770172759: Feature Request
+2026-02-04 02:39:19 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 02:39:19 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 02:39:19 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 02:39:19 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_264a472e.1770172759: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:39:22 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_c0bd850c.1770172762: API Integration Issue
+2026-02-04 02:39:22 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: api_integration
+2026-02-04 02:39:22 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:39:22 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:39:22 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_c0bd850c.1770172762: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:40:29 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_935bf0ef.1770172829: How do I reset my password?...
+2026-02-04 02:40:29 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 02:40:29 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 02:40:29 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 02:40:29 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_935bf0ef.1770172829: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:40:54 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_e325c578.1770172854: The export feature crashes when I...
+2026-02-04 02:40:54 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 02:40:54 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:40:54 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:40:54 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_e325c578.1770172854: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:41:29 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_6dbc7bcc.1770172889: I was charged twice for my...
+2026-02-04 02:41:29 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 02:41:29 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 02:41:29 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:41:29 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_6dbc7bcc.1770172889: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:41:44 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_792d4308.1770172904: Can you add dark mode to...
+2026-02-04 02:41:44 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 02:41:44 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 02:41:44 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 02:41:44 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_792d4308.1770172904: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:42:03 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_bf1dbe4a.1770172923: Our API integration fails intermittently with...
+2026-02-04 02:42:03 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: api_integration
+2026-02-04 02:42:03 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:42:03 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:42:03 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_bf1dbe4a.1770172923: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:45:37 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_53ce70af.1770173137: Password Reset Help
+2026-02-04 02:45:37 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 02:45:37 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 02:45:37 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 02:45:37 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_53ce70af.1770173137: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:45:44 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_93bb4c3b.1770173144: Export Problem
+2026-02-04 02:45:44 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 02:45:44 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:45:44 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:45:44 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_93bb4c3b.1770173144: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:45:48 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_5aa9d149.1770173148: Billing Issue
+2026-02-04 02:45:48 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 02:45:48 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 02:45:48 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:45:48 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_5aa9d149.1770173148: retrieve() got an unexpected keyword argument 'max_articles'
+2026-02-04 02:48:38 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 02:48:39 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_18787eef.1770173328: Password Reset Help
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: auto_reply
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Standard password reset can be handled automatically
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_customer_confirmation
+2026-02-04 02:48:48 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_18787eef.1770173328 processed in 8.19ms
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_618572ab.1770173333: Export Problem
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: escalate_to_human
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_engineering_fix
+2026-02-04 02:48:53 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_618572ab.1770173333 processed in 3.95ms
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_d7e4ca71.1770173339: Billing Issue
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.71)
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: escalate_to_human
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Billing dispute requiring immediate human review
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_billing_review
+2026-02-04 02:48:59 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_d7e4ca71.1770173339 processed in 6.63ms
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_33698a0d.1770173344: Feature Request
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: auto_reply
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: none
+2026-02-04 02:49:04 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_33698a0d.1770173344 processed in 5.33ms
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_c380510e.1770173350: API Integration Issue
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: api_integration
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: escalate_to_human
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: API integration issues require technical team intervention
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_engineering_fix
+2026-02-04 02:49:10 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_c380510e.1770173350 processed in 5.08ms
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_851c67c2.1770173393: How do I reset my password?...
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.89)
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: auto_reply
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Standard password reset can be handled automatically
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_customer_confirmation
+2026-02-04 02:49:53 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_851c67c2.1770173393 processed in 16.17ms
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_60d6c360.1770173418: The export feature crashes when I...
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: escalate_to_human
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_engineering_fix
+2026-02-04 02:50:18 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_60d6c360.1770173418 processed in 6.71ms
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_b3517c69.1770173452: I was charged twice for my...
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.40)
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: escalate_to_human
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Billing dispute requiring immediate human review
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_billing_review
+2026-02-04 02:50:52 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_b3517c69.1770173452 processed in 8.07ms
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_5c63a694.1770173476: Can you add dark mode to...
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.70)
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: auto_reply
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: none
+2026-02-04 02:51:16 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_5c63a694.1770173476 processed in 5.72ms
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_8bd56bd4.1770173501: Our API integration fails intermittently with...
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: api_integration
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: escalate_to_human
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: API integration issues require technical team intervention
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_engineering_fix
+2026-02-04 02:51:41 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_8bd56bd4.1770173501 processed in 7.03ms
+2026-02-04 02:52:26 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_8962999c.1770173546: I need to talk to your...
+2026-02-04 02:52:26 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:52:26 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 02:52:26 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 02:52:26 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:52:26 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:52:26 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_8962999c.1770173546: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:52:46 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_491be0ba.1770173566: how to open my account...
+2026-02-04 02:52:46 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:52:46 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.20)
+2026-02-04 02:52:46 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.20)
+2026-02-04 02:52:46 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.53)
+2026-02-04 02:52:46 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:52:46 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_491be0ba.1770173566: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:53:06 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_2ba5c7b1.1770173586: where I can find details of...
+2026-02-04 02:53:06 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:53:06 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.20)
+2026-02-04 02:53:06 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.10)
+2026-02-04 02:53:06 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:53:06 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:53:06 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_2ba5c7b1.1770173586: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:53:58 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_55a2e37a.1770173638: how do I find pdf download...
+2026-02-04 02:53:58 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:53:58 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 02:53:58 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 02:53:58 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:53:58 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:53:58 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_55a2e37a.1770173638: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_be044663.1770173775: where I can do password reset...
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.89)
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:112 -   Decision: auto_reply
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:113 -   Reason: Standard password reset can be handled automatically
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:114 -   Follow-up: wait_customer_confirmation
+2026-02-04 02:56:15 - enhanced_ai_support_agent - INFO - process_email:143 - Email email_be044663.1770173775 processed in 5.49ms
+2026-02-04 02:56:35 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_ca754016.1770173795: how I can avoid double charge...
+2026-02-04 02:56:35 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:56:35 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.20)
+2026-02-04 02:56:35 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 02:56:35 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.30)
+2026-02-04 02:56:35 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:56:35 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_ca754016.1770173795: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:57:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_4817af5b.1770173830: please revert my charges to card...
+2026-02-04 02:57:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:57:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 02:57:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 02:57:10 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:57:10 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:57:10 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_4817af5b.1770173830: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:59:36 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_bcd87aeb.1770173976: Random Question
+2026-02-04 02:59:36 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:59:36 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 02:59:36 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 02:59:36 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:59:36 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:59:36 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_bcd87aeb.1770173976: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 02:59:40 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_d1bc9b31.1770173980: Random Question
+2026-02-04 02:59:40 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 02:59:40 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 02:59:40 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 02:59:40 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 02:59:40 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 02:59:40 - enhanced_ai_support_agent - ERROR - process_email:147 - Error processing email email_d1bc9b31.1770173980: 'IncomingEmail' object has no attribute 'urgency_confidence'
+2026-02-04 03:00:52 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:00:53 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_855d43c8.1770174063: Random Question
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:01:03 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_855d43c8.1770174063 processed in 5.50ms
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_12bc323d.1770174072: Product Information
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.20)
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.10)
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:01:12 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_12bc323d.1770174072 processed in 3.73ms
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_211a0cc8.1770174076: General Inquiry
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.20)
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:01:16 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_211a0cc8.1770174076 processed in 3.13ms
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_4a098077.1770174080: Password Reset Help
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:01:20 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_4a098077.1770174080 processed in 5.63ms
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_1dd86f00.1770174108: please revert charges to my card...
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:01:48 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_1dd86f00.1770174108 processed in 24.92ms
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_9be4c7fd.1770174128: my api is throwing 404...
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.20)
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.47)
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:02:08 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_9be4c7fd.1770174128 processed in 8.59ms
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_199751e2.1770174159: Can you add dark mode to...
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.70)
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: none
+2026-02-04 03:02:39 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_199751e2.1770174159 processed in 41.63ms
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_484b77a0.1770174185: Can you add colourful icon to...
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.30)
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: none
+2026-02-04 03:03:05 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_484b77a0.1770174185 processed in 8.27ms
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_95e467d7.1770174229: UI Enhancement Request
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.95)
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: none
+2026-02-04 03:03:49 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_95e467d7.1770174229 processed in 43.65ms
+2026-02-04 03:04:34 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:04:35 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_451cf30e.1770174290: The export feature is not loading...
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.20)
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:04:50 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_451cf30e.1770174290 processed in 6.89ms
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_a7883b8a.1770174313: UI Enhancement Request
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.95)
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:05:13 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_a7883b8a.1770174313 processed in 7.85ms
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_c2a1beaf.1770174318: Feature Request
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: none
+2026-02-04 03:05:18 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_c2a1beaf.1770174318 processed in 5.24ms
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_da27e98f.1770174327: UI Request
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.72)
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:05:27 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_da27e98f.1770174327 processed in 2.78ms
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_e4eea498.1770174334: Mobile App Enhancement
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.67)
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:05:34 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_e4eea498.1770174334 processed in 5.18ms
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_e12f6a84.1770174355: The export feature is not loading...
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.20)
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:05:55 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_e12f6a84.1770174355 processed in 30.15ms
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_e28dea5e.1770174387: Our API integration fails intermittently and...
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: api_integration
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.80)
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: API integration issues require technical team intervention
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:06:27 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_e28dea5e.1770174387 processed in 5.99ms
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_622087d2.1770174406: how can I avoid getting charged...
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.20)
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.20)
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:06:46 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_622087d2.1770174406 processed in 5.63ms
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_34859f4f.1770174421: I am not able to login...
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.20)
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.59)
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:07:01 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_34859f4f.1770174421 processed in 7.39ms
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_925d54cf.1770174462: Can you add colourful page to...
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.60)
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.30)
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:07:42 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_925d54cf.1770174462 processed in 7.35ms
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_62bd2779.1770174488: mobile app page does not load...
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.40)
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:08:08 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_62bd2779.1770174488 processed in 6.22ms
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_d8e37ea9.1770174550: Mobile App Issue
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.40)
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:09:10 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_d8e37ea9.1770174550 processed in 2.99ms
+2026-02-04 03:09:56 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:09:56 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_40595720.1770174600: Mobile App Issue
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.60)
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:10:00 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_40595720.1770174600 processed in 4.69ms
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_3183b9d9.1770174607: App Problem
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.60)
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:10:07 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_3183b9d9.1770174607 processed in 4.38ms
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_c89535ff.1770174610: Performance Issue
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:10:10 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_c89535ff.1770174610 processed in 2.57ms
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_4a163e6e.1770174613: Feature Request
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.10)
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:10:13 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_4a163e6e.1770174613 processed in 3.30ms
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_314bd482.1770174634: mobile app page does not load...
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:10:34 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_314bd482.1770174634 processed in 10.66ms
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_b8b71094.1770174670: The export feature is not working...
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.20)
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:11:10 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_b8b71094.1770174670 processed in 6.33ms
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_dd2c931b.1770174707: Export Problem
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.20)
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:11:47 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_dd2c931b.1770174707 processed in 6.59ms
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_17234983.1770174743: Can you add dark mode to...
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: dark_mode_request
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: feature_request (confidence: 0.90)
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: low (confidence: 0.90)
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.70)
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Feature request can be acknowledged and tracked
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: none
+2026-02-04 03:12:23 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_17234983.1770174743 processed in 13.20ms
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_77eac49b.1770174747: I was charged twice for my...
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.40)
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Billing dispute requiring immediate human review
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_billing_review
+2026-02-04 03:12:27 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_77eac49b.1770174747 processed in 17.17ms
+2026-02-04 03:12:31 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:12:31 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_7a16a310.1770174752: The export feature crashes when I...
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:12:32 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_7a16a310.1770174752 processed in 14.23ms
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_dd39ee44.1770174759: How do I reset my password?...
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.89)
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:12:39 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_dd39ee44.1770174759 processed in 4.88ms
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_f8334207.1770174762: Our API integration fails intermittently with...
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: api_integration
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: API integration issues require technical team intervention
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:12:42 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_f8334207.1770174762 processed in 2.24ms
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_6562c3ba.1770174781: Export Problem
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:13:01 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_6562c3ba.1770174781 processed in 6.18ms
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_91906a5f.1770174785: Export Issue
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:13:05 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_91906a5f.1770174785 processed in 4.11ms
+2026-02-04 03:13:08 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_34949337.1770174788: PDF Export Problem
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.17)
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:13:09 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_34949337.1770174788 processed in 5.16ms
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_84e27305.1770174793: Password Help
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:13:13 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_84e27305.1770174793 processed in 3.15ms
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_dc63d27a.1770174797: Random Question
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:13:17 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_dc63d27a.1770174797 processed in 9.39ms
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_aa0ce4d1.1770174826: The export feature is not working...
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:13:46 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_aa0ce4d1.1770174826 processed in 6.49ms
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_0d5970e2.1770174833: How do I reset my password?...
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.89)
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:13:53 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_0d5970e2.1770174833 processed in 9.07ms
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_ea7e3a74.1770174842: I am unable to login...
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.20)
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.63)
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:14:02 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_ea7e3a74.1770174842 processed in 6.24ms
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_b89be874.1770174863: my email is not going...
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.17)
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:14:23 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_b89be874.1770174863 processed in 4.33ms
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_2f27e729.1770174888: I am having internet connectivity issue...
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.20)
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:14:48 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_2f27e729.1770174888 processed in 4.80ms
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_3707652a.1770174911: reports are not getting generated...
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:15:11 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_3707652a.1770174911 processed in 9.00ms
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_9178c814.1770174952: excel export is not working...
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:15:52 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_9178c814.1770174952 processed in 6.38ms
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_bfc94e2e.1770174988: Excel Export Problem
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:16:28 - enhanced_ai_support_agent - INFO - process_email:147 - Email email_bfc94e2e.1770174988 processed in 7.01ms
+2026-02-04 03:17:31 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:17:31 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_088b58f4.1770175055: Excel Export Problem
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:17:35 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_088b58f4.1770175055 processed in 9.30ms
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_3e470bb7.1770175059: PDF Export Issue
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.11)
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:17:39 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_3e470bb7.1770175059 processed in 7.06ms
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_ed133d9f.1770175063: CSV Export Problem
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.17)
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:17:43 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_ed133d9f.1770175063 processed in 4.35ms
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_8cc8794c.1770175066: CSV Export Problem
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.17)
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:17:46 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_8cc8794c.1770175066 processed in 3.28ms
+2026-02-04 03:19:47 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:19:47 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_d6200339.1770175190: Excel Export Problem
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:19:50 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_d6200339.1770175190 processed in 7.18ms
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_23c02cd3.1770175196: CSV Export Issue
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.17)
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:19:56 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_23c02cd3.1770175196 processed in 6.65ms
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_40a7a2d6.1770175221: excel export is not working...
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: export_crash
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.90)
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Technical bug requiring engineering investigation
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_engineering_fix
+2026-02-04 03:20:21 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_40a7a2d6.1770175221 processed in 13.50ms
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_b2da3775.1770175234: I was charged twice for my...
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: double_charge
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.90)
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.40)
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with empathetic tone
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Billing dispute requiring immediate human review
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_billing_review
+2026-02-04 03:20:34 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_b2da3775.1770175234 processed in 8.39ms
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_5083ac63.1770175247: I want to reverse my transaction...
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:20:47 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_5083ac63.1770175247 processed in 8.08ms
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_9a70fe1f.1770175278: Transaction Reversal
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: bug (confidence: 0.30)
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:21:18 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_9a70fe1f.1770175278 processed in 6.24ms
+2026-02-04 03:22:47 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:22:47 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_86c45462.1770175371: Transaction Reversal
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: transaction_reversal
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:22:51 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_86c45462.1770175371 processed in 4.17ms
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_2443ab1e.1770175378: Charge Issue
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.40)
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.40)
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:22:58 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_2443ab1e.1770175378 processed in 5.12ms
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_c24da2e7.1770175383: Payment Problem
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.40)
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.10)
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.34)
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:23:03 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_c24da2e7.1770175383 processed in 5.17ms
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_0cfa6227.1770175389: Password Help
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:23:09 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_0cfa6227.1770175389 processed in 4.34ms
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_dc9d6b5a.1770175408: I want to reverse my transaction...
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: transaction_reversal
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:23:28 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_dc9d6b5a.1770175408 processed in 6.77ms
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_256b6fe8.1770175431: my card transaction is failed...
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:23:51 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_256b6fe8.1770175431 processed in 11.77ms
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_55d845a3.1770175453: Card Transaction Failed
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: general
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: technical_issue (confidence: 0.40)
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:24:13 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_55d845a3.1770175453 processed in 5.35ms
+2026-02-04 03:26:08 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:26:09 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_0f081034.1770175575: Card Transaction Failed
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.40)
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:26:15 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_0f081034.1770175575 processed in 8.32ms
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_de08716f.1770175589: Payment Declined
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.37)
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:26:29 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_de08716f.1770175589 processed in 4.68ms
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_13de88d7.1770175595: Debit Card Issue
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.60)
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:26:35 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_13de88d7.1770175595 processed in 4.30ms
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_43d5c1a3.1770175599: Password Help
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:26:39 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_43d5c1a3.1770175599 processed in 4.86ms
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_dfe47fa3.1770175618: my card transaction is failed...
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.33)
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:26:58 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_dfe47fa3.1770175618 processed in 8.05ms
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_9fc7d91c.1770175630: my card was declined...
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:27:10 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_9fc7d91c.1770175630 processed in 8.49ms
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_6ab22fc3.1770175687: Card Declined
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:28:07 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_6ab22fc3.1770175687 processed in 4.89ms
+2026-02-04 03:28:50 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:28:51 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:28:57 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_95f599f2.1770175737: Card Declined
+2026-02-04 03:28:57 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:28:57 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:28:57 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:28:57 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:28:58 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:28:58 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:28:58 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:28:58 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:28:58 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_95f599f2.1770175737 processed in 477.36ms
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_75b104ad.1770175748: Password Help
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: password_reset
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: account (confidence: 0.90)
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.90)
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 1.00)
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with friendly tone
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: auto_reply
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Standard password reset can be handled automatically
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:29:08 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_75b104ad.1770175748 processed in 191.22ms
+2026-02-04 03:29:45 - enhanced_ai_support_agent - INFO - __init__:40 - Initializing Enhanced Customer Support Agent with gemini
+2026-02-04 03:29:45 - enhanced_ai_support_agent - INFO - __init__:58 - All enhanced components initialized successfully
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_e2ff6e9a.1770175789: Card Declined
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:29:49 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_e2ff6e9a.1770175789 processed in 307.81ms
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_7af95c0c.1770175849: my card was declined...
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: medium (confidence: 0.50)
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.00)
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:30:49 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_7af95c0c.1770175849 processed in 165.09ms
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_f7fa2d00.1770175871: my card transaction failed...
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.20)
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:31:11 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_f7fa2d00.1770175871 processed in 162.29ms
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:65 - Processing email email_f6a9b611.1770175904: Card Transaction Failed
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:73 -   Scenario identified: card_payment_failed
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:80 -   Topic: billing (confidence: 0.90)
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:88 -   Urgency: high (confidence: 0.30)
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:96 -   Retrieved 1 articles (relevance: 0.25)
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:105 -   Generated response with professional tone
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:116 -   Decision: escalate_to_human
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:117 -   Reason: Low confidence classification requires human review
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:118 -   Follow-up: wait_customer_confirmation
+2026-02-04 03:31:44 - enhanced_ai_support_agent - INFO - process_email:151 - Email email_f6a9b611.1770175904 processed in 117.18ms

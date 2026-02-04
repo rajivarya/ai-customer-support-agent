@@ -1,0 +1,34 @@
+{
+  "emails": [
+    {
+      "email_id": "email_001",
+      "subject": "Password Reset Help",
+      "body": "Hi, I forgot my password and can't log into my account. How do I reset it? Thanks!",
+      "sender": "user1@example.com"
+    },
+    {
+      "email_id": "email_002",
+      "subject": "Export feature crashing",
+      "body": "The export feature crashes every time I try to export to PDF format. I've tried multiple times and it fails consistently. This is blocking my work. Please help!",
+      "sender": "user2@example.com"
+    },
+    {
+      "email_id": "email_003",
+      "subject": "URGENT: Double charged for subscription!",
+      "body": "I just checked my credit card and I was charged TWICE for this month's subscription! This is $99 x 2 = $198. I need this fixed immediately and want a refund for the duplicate charge. This is unacceptable!",
+      "sender": "user3@example.com"
+    },
+    {
+      "email_id": "email_004",
+      "subject": "Feature Request: Dark Mode",
+      "body": "Hi team! Love your product. Would it be possible to add a dark mode to the mobile app? I often use the app at night and it would be much easier on the eyes. Just a suggestion. Thanks for considering!",
+      "sender": "user4@example.com"
+    },
+    {
+      "email_id": "email_005",
+      "subject": "API Integration Issues - 504 Errors",
+      "body": "Our API integration has been failing intermittently with 504 timeout errors for the past 2 days. The errors happen randomly - sometimes requests succeed, sometimes they timeout after 10 seconds. We're using the /v2/users endpoint with POST requests. This is affecting our production system. Can you investigate? Error logs attached in separate email.",
+      "sender": "developer@company.com"
+    }
+  ]
+}
